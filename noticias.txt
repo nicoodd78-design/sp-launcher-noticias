@@ -1,0 +1,9 @@
+# Noticias del launcher. Una noticia por linea, con este formato:
+#     titulo | texto
+# (tambien se puede poner fecha:  fecha | titulo | texto)
+# Las lineas que empiezan con # se ignoran. Maximo 20 noticias.
+# Guardar el archivo como UTF-8 para que se vean bien los acentos.
+
+Sudamerican Project | Ligas sudamericanas, Copa Libertadores y Copa Sudamericana en tu PES 2021. Por Pantera del PES.
+Switcher Europeo | Premier League, Mundial de selecciones con su nuevo formato, Champions League y Europa League. Activalo en un solo clic y volve cuando quieras.
+Seguinos | No te olvides de seguirnos en nuestras redes para enterarte de mas novedades.
